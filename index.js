@@ -1,12 +1,12 @@
 const {faker} = require("@faker-js/faker");
 
-const createRandomUser = () => {
+const geteRandomUser = () => {
     return {
-        userId: faker.string.uuid(),
+        id: faker.string.uuid(),
         username: faker.internet.username(),
         email: faker.internet.email(),
         password: faker.internet.password(),
     };
 };
 
-console.log(createRandomUser());
+console.log(geteRandomUser());
