@@ -8,21 +8,6 @@ const connection = mysql.createConnection({
     password: "Ansh#2022",
 });
 
-let q = "INSERT INTO user (id, username, email, password) VALUES ?";
-let users = [
-    ["123", "123_user", "user123@gmail.com", "123user"],
-    ["123b", "123b_user", "user123b@gmail.com", "123buser"],
-    ["123c", "123c_user", "user123c@gmail.com", "123cuser"]
-];
-try{
-    connection.query(q, [users], (err, result) =>{
-        if(err) throw err;
-        console.log(result);
-    });
-}catch(err){
-    console.log("Error : ", err);
-}
-
 const geteRandomUser = () => {
     return {
         id: faker.string.uuid(),
@@ -31,3 +16,21 @@ const geteRandomUser = () => {
         password: faker.internet.password(),
     };
 };
+
+let q = "INSERT INTO user (id, username, email, password) VALUES ?";
+let data = [];
+for(let i=1; i<=100; i++){
+    let user = geteRandomUser();
+    data.push([user.id, user.username, user.email, user.password]);
+}
+
+try{
+    connection.query(q, [data], (err, result) =>{
+        if(err) throw err;
+        console.log(result);
+    });
+}catch(err){
+    console.log("Error : ", err);
+}
+
+connection.end();
