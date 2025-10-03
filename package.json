@@ -1,0 +1,23 @@
+{
+  "name": "8-sqlclass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyashJ5709/SQLCLASS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shreyashJ5709/SQLCLASS/issues"
+  },
+  "homepage": "https://github.com/shreyashJ5709/SQLCLASS#readme",
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0"
+  }
+}
